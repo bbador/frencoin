@@ -1,0 +1,11 @@
+{
+  "name": "FrenCoin",
+  "symbol": "FREN",
+  "description": "FrenCoin is a community-first meme coin built for frens. Fun, fair, and no rug.",
+  "image": "https://i.imgur.com/dfZQP7l.png",
+  "external_url": "",
+  "attributes": [
+    { "trait_type": "Type", "value": "Meme Coin" }
+  ]
+}
+
